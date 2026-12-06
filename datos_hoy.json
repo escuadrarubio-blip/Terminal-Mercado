@@ -1,15 +1,15 @@
 {
   "mercado": {
     "SPY": 728.08,
-    "RSP": 219.83,
-    "VIX": 21.77,
-    "Ratio_SPY_RSP": 3.312,
+    "RSP": 219.78,
+    "VIX": 21.67,
+    "Ratio_SPY_RSP": 3.3128,
     "Ratio_High_Yield_HYG_IEI": 0.6676,
     "Ratio_Cobre_Oro_COPX_GLD": 0.1831
   },
   "opciones_spy": {
-    "Vencimiento_Evaluado": "2026-12-04",
-    "Put_Call_Ratio_Volumen": 1.1193,
+    "Vencimiento_Evaluado": "2026-12-07",
+    "Put_Call_Ratio_Volumen": 1.0886,
     "Soporte_Max_Put_OI": 700.0,
     "Resistencia_Max_Call_OI": 750.0
   },
