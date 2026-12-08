@@ -1,86 +1,105 @@
+# INFORME MATUTINO DE INTELIGENCIA DE MERCADO (SESIÓN DIARIA)
+**Fecha:** 8 de diciembre de 2026 | **Terminal de Mercados & Estrategia Macro**
+
+---
+
 ### 1. Titular Operativo y Diagnóstico de 1 Frase
 
-**Colchón de liquidez pasiva extinguido (ON RRP en cero) con TGA en máximos: el mercado entra en régimen de alta fragilidad y volatilidad estructural.**
-
-El agotamiento total de la facilidad de recompra inversa sitúa la fontanería bancaria en un régimen inelástico, donde cualquier emisión fiscal drena directamente reservas del sistema, coincidiendo con un VIX por encima de 20 y una amplitud de mercado marcadamente estrecha.
+* **Titular Operativo:** Agotamiento del Colchón de Liquidez en el ON RRP y VIX sobre 21: El Mercado Opera sin Red de Seguridad Bajo un Techo Técnico en 733.
+* **Diagnóstico de una Frase:** La liquidez neta del sistema está contraída por la acumulación masiva de fondos en la Cuenta General del Tesoro ($962.700M) con el Repo Inverso prácticamente a cero ($0,48M), lo que traslada cualquier tensión directamente a las reservas bancarias e incrementa la fragilidad de un índice sostenido únicamente por una concentración extrema en megacaps.
 
 ---
 
 ### 2. Estado de la Liquidez y Macro (FED, Balance, Tipos)
 
-La lectura de la fontanería institucional revela un cambio de fase crítico en la microestructura de fondeo:
+Para entender cómo respira el mercado, debemos recordar la ecuación física de la liquidez neta disponible para los activos de riesgo:
 
-*   **Agotamiento terminal del ON RRP:** Con un saldo de apenas **0.504 millones de USD**, el amortiguador pasivo de la Reserva Federal ha desaparecido por completo. Durante las fases previas del *Quantitative Tightening* (QT), las emisiones del Tesoro eran absorbidas por los Fondos del Mercado Monetario (MMF) retirando efectivo del ON RRP sin tocar las reservas bancarias. Hoy ese colchón no existe.
-*   **Drenaje fiscal agresivo (TGA):** La Cuenta General del Tesoro (*Treasury General Account*) se sitúa en un nivel excepcionalmente elevado de **962.700 millones de USD** ($962,7B). Al estar el ON RRP drenado, cada dólar que el Tesoro mantiene esterilizado en la TGA se descuenta uno a uno de las reservas de los bancos comerciales depositadas en la FED.
-*   **Liquidez Neta Restrictiva:** La liquidez neta del sistema se ubica en **5,775 billones de USD** ($\text{Balance FED } [6,738\text{T}] - \text{TGA } [0,963\text{T}] - \text{ON RRP } [\approx 0]$). Con una tasa efectiva de fondos federales en **3,88%**, el coste del dinero permanece elevado mientras el balance de la banca entra en la zona de demanda inelástica de reservas (aproximándose al *Lowest Comfortable Level of Reserves* o LCLoR). 
+$$\text{Liquidez Neta} = \text{Balance Fed} - \text{TGA} - \text{ON RRP}$$
 
-*En lenguaje pedagógico:* Se ha vaciado por completo el "tanque auxiliar" de agua (el repo inverso). A partir de ahora, cada vez que el Tesoro estadounidense recauda impuestos o emite deuda para llenar su cuenta corriente, le succiona directamente la sangre (las reservas líquidas) a los bancos comerciales. La fontanería se ha quedado sin lubricante.
+Con los datos actuales de la Reserva Federal:
+* **Balance de la Fed:** \$6.737.773 M (\$6,738 Billones).
+* **TGA (Treasury General Account):** \$962.700 M (\$962,7 Billones).
+* **ON RRP (Facilidad de Repo Inverso Nocturno):** \$0,481 M (prácticamente \$0).
+* **Liquidez Neta Resultante:** **\$5,775 Billones**.
+* **Tasa FEDFUNDS:** 3,88%.
+
+**Mecanismo Microestructural y Diagnóstico de Balance:**
+El dato crítico del régimen actual es la extinción efectiva del **ON RRP (\$0,481 M)**. Mientras el Repo Inverso se mantuvo elevado, actuó como una esponja: el Tesoro emitía deuda o recaudaba impuestos y el dinero salía de los fondos monetarios (MMF) aparcados en la Fed sin drenar las reservas de la banca comercial. 
+
+Hoy, esa esponja está **completamente seca**. Con la TGA absorbiendo casi un billón de dólares (\$962.700 M) que quedan esterilizados en la cuenta del gobierno en la Fed, cada nueva emisión o liquidación impositiva drena **directamente reservas bancarias mayoristas**. Esto impone fricciones directas de balance (Filtro 1) y encarece la capacidad de los *dealers* e intermediarios primarios para financiar inventarios en el mercado repo interbancario. La liquidez de base no es expansiva; se encuentra en un régimen restrictivo y vulnerable.
 
 ---
 
 ### 3. Amplitud y Régimen de Mercado (SPY vs RSP, VIX, Cobre/Oro)
 
-El comportamiento de los activos intermercado valida el estrés que anticipan los balances:
-
-*   **Régimen de Volatilidad (VIX en 21,67):** El cruce sostenido del umbral psicológico e institucional de 20 puntos confirma un régimen de **Gamma Negativa** para los creadores de mercado (*dealers*). En este entorno, los intermediarios se ven obligados a amplificar los movimientos: vender cuando el mercado baja y comprar cuando sube, eliminando la liquidez en los libros de órdenes intradía.
-*   **Concentración Extrema (Ratio SPY/RSP en 3,3128):** El índice ponderado por capitalización cotiza a más del triple del índice equiponderado ($728,08 frente a $219,78). La salud del mercado general está profundamente deteriorada; un puñado de mega-capitalizaciones sostiene el índice artificialmente, mientras la masa de acciones medianas y pequeñas sufre la falta de liquidez.
-*   **Pulso Macroeconómico Global (Ratio COPX/GLD en 0,1831):** El desplome del ratio cobre frente al oro refleja un entorno de aversión al riesgo y desaceleración fabril/industrial frente al refugio monetario. 
-*   **Riesgo de Crédito (Ratio HYG/IEI en 0,6676):** El crédito corporativo de alto rendimiento cotiza comprimido frente a la deuda soberana a corto/medio plazo, mostrando cautela y ausencia de apetito especulativo por apalancamiento crediticio.
+* **VIX en 21,83:** El índice de volatilidad ha superado el umbral psicológico e institucional de 20 puntos. Entramos en un régimen donde la complacencia de volatilidad baja desaparece y los creadores de mercado empiezan a ensanchar horquillas de cotización (*spreads*) y a proteger su inventario ante posibles picos de volatilidad realizada.
+* **Ratio SPY / RSP (3,3261) con SPY en 724,36 y RSP en 217,78:** La dispersión es severa. Un ratio tan elevado refleja una divergencia estructural: el índice ponderado por capitalización (SPY) oculta la debilidad del índice equiponderado (RSP). El mercado sube sostenido por un puñado de gigantes corporativos, mientras la mediana de las acciones cotizadas se desangra o no acompaña. Esto no es salud de mercado; es fragilidad por concentración.
+* **Ratio Cobre/Oro (COPX / GLD = 0,1839):** El termómetro del ciclo macroeconómico global (Doctor Cobre frente al Oro de refugio) cotiza en niveles deprimidos. Confirma que el dinero inteligente no está descontando una aceleración del crecimiento industrial, sino que busca cobertura ante desaceleración o estanflación.
+* **Ratio Crédito High Yield / Deuda Soberana Corta (HYG / IEI = 0,6664):** Muestra una prima de riesgo crediticio contenida pero vigilante, coherente con un entorno donde el crédito corporativo de menor calidad comienza a sentir el coste de fondeo persistente con tipos oficiales en el 3,88%.
 
 ---
 
-### 4. Mapeo de Posicionamiento de Opciones (Zonas de dolor, muros de Puts y Calls)
+### 4. Mapeo de Posicionamiento de Opciones (SPY)
 
-Con vencimiento inmediato evaluado al **07 de diciembre de 2026**, la estructura del libro de derivados sobre el SPY (spot en **728,08**) define con precisión el campo de batalla:
+* **Vencimiento Evaluado:** 2026-12-08 (Sesión Diaria / 0DTE dominante).
+* **Put/Call Ratio de Volumen:** **1,2328** (Clara dominancia de compra/negociación de Puts protectoras sobre Calls).
+* **Resistencia Estructural (Call Wall / Max Call OI):** **733,0**.
+* **Soporte Estructural (Put Wall / Max Put OI):** **702,0**.
+* **Precio Spot:** **724,36**.
 
-*   **Muro de Puts (Soporte Estructural Clave): 700,0.** Representa el nivel de máxima concentración de interés abierto (*Open Interest*) en opciones de venta. Es la línea de defensa final institucional; una perforación de este nivel desataría ventas forzosas en cascada (*fire sales*) por descorrelación de coberturas.
-*   **Muro de Calls (Techo de Gamma): 750,0.** Techo operativo indiscutible. A medida que el precio se acerca a 750, los intermediarios deben liquidar futuros largos comprados previamente como cobertura, generando una fricción vendedora natural.
-*   **Sentimiento Táctico (Put/Call Ratio de Volumen en 1,0886):** Lectura por encima de la paridad que confirma la demanda activa y sostenida de coberturas a la baja por parte del dinero institucional, consistente con el régimen de VIX > 20.
-*   **Rango de Compresión Operativa:** Con el spot en 728,08, el activo cotiza en una zona de tierra de nadie, sesgado hacia la mitad inferior del canal de distribución de riesgo (rango de 50 puntos entre 700 y 750).
+**Dinámica de Cobertura de los Creadores de Mercado:**
+1. **La Barrera Superior (733,0):** El precio cotiza a menos de 9 puntos del muro de Calls (733,0). A medida que el SPY se aproxime a 733,0, los creadores de mercado que vendieron esas Calls deben cubrirse vendiendo futuros a medida que el delta se satura hacia 1,0, generando un potente "freno magnético" o techo de rechazo para la sesión intradía.
+2. **El Sesgo Bajista del Flujo (P/C 1,2328):** La preferencia por Puts intradía combinada con un VIX > 21 sitúa a los *dealers* en un régimen de cobertura reactivo. Si el SPY pierde niveles pivote intradía, el aumento de la volatilidad implícita forzará ventas mecánicas de delta en futuros para mantener la neutralidad del libro de órdenes, acelerando cualquier corrección hacia zonas de soporte.
+3. **El Suelo Mayor (702,0):** La concentración máxima de Puts se sitúa en 702,0, definiendo el extremo inferior de la caja de subasta institucional para la estructura actual.
 
 ---
 
 ### 5. Conclusión y Escenario Más Probable para la Sesión / Semana
 
-**Escenario Principal: Lateral-Bajista con Sesgo de Desgaste Mecánico.**
+**Conclusión:**
+El mercado financiero navega sin el amortiguador del ON RRP, con un drenaje masivo de reservas hacia la TGA y con un VIX que alerta de fricciones latentes. La aparente fortaleza del SPY en 724,36 esconde una amplitud raquítica (SPY/RSP en 3,3261) y carece del respaldo de los activos cíclicos (Cobre/Oro deprimido).
 
-Dada la convergencia de:
-1. Agotamiento total del colchón de liquidez pasiva (ON RRP = 0).
-2. Régimen de VIX en 21,67 (Gamma corta para los intermediarios).
-3. Put/Call Ratio en 1,09 y divergencia SPY/RSP en máximos.
+**Escenario Más Probable:**
+* **Intradía (Sesión Actual):** Agotamiento del impulso alcista frente a la zona de **730 - 733 (Call Wall)**. El sesgo operativo más probable es una sesión de rechazo en resistencia o consolidación distributiva con presión hacia la baja, vigilando un primer soporte intermedio de equilibrio antes de comprometer niveles más profundos. 
+* **Estructura Semanal:** Mientras el SPY no perfore y consolide con volumen y amplitud genuina (RSP acompañando) por encima de **733,0**, el sesgo favorece la cautela. Si la presión de venta perfora zonas intermedias, el vacío de liquidez pasiva en el libro puede inducir un deslizamiento hacia el rango de dolor de los creadores de mercado con objetivo final en la zona del muro de protección en **702,0**.
 
-El escenario con mayor probabilidad matemática es un intento de rebote técnico vulnerable que encontrará rechazo ante cualquier aproximación hacia los **735,00 – 740,00**, seguido de una rotación bajista a testear la solidez del Muro de Puts en **700,00 – 705,00**. En tanto la TGA no libere liquidez o la Reserva Federal no modere la absorción, los rallies deben ser interpretados como episodios de cobertura de cortos (*short covering*) y no como acumulación estructural genuina.
+*Regla táctica del día:* En resistencias mayores con VIX > 21 y liquidez de balance exhausta, no se persiguen rupturas al alza.
 
 ---
 
-### 6. Bloque JSON de Salida Estructurada
+### 6. Bloque JSON Estructurado para Sistemas de Trading
 
 ```json
 {
-  "informe_estrategico": {
-    "fecha_ejecucion": "2026-12-06",
-    "tipo_informe": "Informe Semanal (Perspectiva Estratégica)",
-    "sesgo_direccional": "Lateral-Bajista",
-    "regimen_volatilidad": "VIX Alto / Gamma Negativa",
-    "fontaneria_monetaria": {
-      "liquidez_neta_billones": 5.775,
-      "tga_millones": 962700.0,
-      "on_rrp_millones": 0.504,
-      "diagnostico_reservas": "Zona inelástica por drenaje de TGA y colchón ON RRP agotado"
-    },
-    "niveles_clave_spy": {
-      "precio_referencia": 728.08,
-      "soporte_critico_muro_puts": 700.0,
-      "resistencia_clave_muro_calls": 750.0,
-      "rango_esperado_semanal": [700.0, 742.0]
-    },
-    "metricas_intermercado": {
-      "ratio_spy_rsp": 3.3128,
-      "put_call_ratio_vol": 1.0886,
-      "ratio_cobre_oro": 0.1831,
-      "ratio_credito_hyg_iei": 0.6676
-    },
-    "accion_sugerida": "Venta en retrocesos / Cobertura de posiciones largas ante aproximación a niveles de 738-745; vigilar soporte institucional en 700."
+  "fecha_ejecucion": "2026-12-08",
+  "diagnostico_macro": {
+    "regimen_liquidez": "RESTRICTIVO",
+    "liquidez_neta_billones": 5.775,
+    "estado_on_rrp": "AGOTADO",
+    "presion_tga": "ALTA",
+    "fedfunds_tasa": 3.88
+  },
+  "diagnostico_mercado": {
+    "regimen_volatilidad": "VOL_EXPANSION_STRESS",
+    "vix_valor": 21.83,
+    "amplitud_mercado": "DIVERGENCIA_BAJISTA_CONCENTRADA",
+    "ratio_spy_rsp": 3.3261,
+    "ratio_cobre_oro": 0.1839,
+    "ratio_high_yield": 0.6664
+  },
+  "niveles_opciones_spy": {
+    "spot_actual": 724.36,
+    "call_wall_resistencia": 733.0,
+    "put_wall_soporte": 702.0,
+    "put_call_ratio_vol": 1.2328,
+    "distancia_call_wall_pct": 1.19,
+    "distancia_put_wall_pct": -3.09
+  },
+  "sesgo_operativo": {
+    "direccion_sesion": "NEUTRAL_BAJISTA",
+    "zona_resistencia_intradia": [730.0, 733.0],
+    "zona_soporte_critico": 702.0,
+    "accion_recomendada": "VENDER_EN_RESISTENCIA_CALL_WALL"
   }
 }
 ```
