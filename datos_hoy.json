@@ -1,23 +1,23 @@
 {
   "mercado": {
-    "SPY": 697.43,
-    "RSP": 210.23,
-    "VIX": 23.97,
-    "Ratio_SPY_RSP": 3.3175,
-    "Ratio_High_Yield_HYG_IEI": 0.6601,
-    "Ratio_Cobre_Oro_COPX_GLD": 0.1747
+    "SPY": 696.15,
+    "RSP": 208.96,
+    "VIX": 23.75,
+    "Ratio_SPY_RSP": 3.3315,
+    "Ratio_High_Yield_HYG_IEI": 0.6605,
+    "Ratio_Cobre_Oro_COPX_GLD": 0.1755
   },
   "opciones_spy": {
-    "Vencimiento_Evaluado": "2026-12-15",
-    "Put_Call_Ratio_Volumen": 1.072,
-    "Soporte_Max_Put_OI": 690.0,
-    "Resistencia_Max_Call_OI": 720.0
+    "Vencimiento_Evaluado": "2026-12-16",
+    "Put_Call_Ratio_Volumen": 0.79,
+    "Soporte_Max_Put_OI": 680.0,
+    "Resistencia_Max_Call_OI": 700.0
   },
   "macro_fred": {
     "Tasa_FEDFUNDS": 3.88,
     "Balance_FED_Millones": 6743107.0,
     "TGA_Millones": 867519.0,
-    "Repo_Inverso_Millones": 0.329,
+    "Repo_Inverso_Millones": 9.871,
     "Liquidez_Neta_Billones_USD": 5.876
   }
 }
