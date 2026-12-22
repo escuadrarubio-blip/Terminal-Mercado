@@ -1,97 +1,115 @@
-### 1. Titular Operativo y Diagnóstico de 1 Frase
+# INFORME MATUTINO DE INTELIGENCIA DE MERCADO
+**Sesión:** Diaria (22 de diciembre de 2026)  
+**Mesa de Estrategia Macro y Microestructura Financiera**
 
-**Titular:** Compresión de Gamma bajo Techo de 740 y Agotamiento Estructural del Colchón del RRP.  
-**Diagnóstico:** El mercado exhibe una tracción alcista concentrada y estrecha hacia el muro de llamadas en 740.0, pero opera sobre una base de liquidez vulnerable al haberse extinguido por completo el amortiguador del repo inverso (ON RRP).
+---
+
+### 1. Titular Operativo y Diagnóstico de 1 Frase
+**SPY perfora el Muro de Puts de 730 con ON RRP agotado: la absorción de reservas en la TGA fuerza un régimen defensivo con aceleración por gamma corta.**  
+*Diagnóstico:* Con el colchón de liquidez no bancaria prácticamente en cero ($0.262M), el drenaje fiscal impacta directo en las reservas de los intermediarios, mientras que la cotización del SPY (727.44) por debajo de la mayor concentración de Puts (730.0) transfiere el control intradía a la cobertura mecánica de los creadores de mercado.
 
 ---
 
 ### 2. Estado de la Liquidez y Macro (FED, Balance, Tipos)
+* **Tasa FEDFUNDS:** 3.88%  
+* **Balance Total de la Reserva Federal:** $6,749,679 M (~$6.75 billones)  
+* **Cuenta General del Tesoro (TGA):** $849,676 M (~$849.7 mil millones)  
+* **Facilidad de Repo Inverso Nocturno (ON RRP):** $0.262 M (~$0.26 millones)  
+* **Liquidez Neta Agregada:** $5.90 billones  
 
-El análisis de balance agregado del sistema intermediario (Filtro 1 de Liquidez Base) revela una transición crítica en la fontanería financiera:
-
-*   **Balance Total de la Reserva Federal:** 6,749,679 M$ (~6.75 billones de dólares).
-*   **Cuenta General del Tesoro (TGA):** 849,676 M$ (~849.68 mil millones de dólares), drenando poder de compra del circuito comercial.
-*   **Facilidad de Repo Inverso Nocturno (ON RRP):** Prácticamente en cero técnico: **0.296 M$**.
-*   **Liquidez Neta Agregada:** Calculada según la identidad contable estándar ($\text{Balance FED} - \text{TGA} - \text{ON RRP}$) en **5.90 billones de dólares** (5.8997 billones).
-*   **Tasa FEDFUNDS:** 3.88%.
-
-**¿Por qué es crucial la lectura del ON RRP a 0.296 M$?**  
-Como establece la física de balances interbancarios, mientras el saldo del ON RRP se mantenía elevado, las emisiones primarias del Tesoro de EE. UU. eran absorbidas por los Fondos del Mercado Monetario (MMF) esterilizando el impacto contractivo sobre los bancos. Hoy, con el ON RRP en niveles residuales, **el colchón se ha evaporado**. 
-
-Cualquier acumulación adicional en la TGA o drenaje por liquidaciones impositivas incide directamente contra las reservas de los bancos comerciales. La liquidez neta del sistema se sitúa en un umbral estricto de 5.9 billones: el balance bancario entra en zona de racionamiento marginal, donde la capacidad de los *primary dealers* para financiar inventario a través del repo privado queda desprovista de holgura.
+#### Interpretación de Balance y Mecánica de Fondeo (Filtro 1 de Microestructura)
+La métrica determinante del balance agregado radica en la **extinción práctica del colchón del ON RRP** (reducido a un saldo residual de apenas $0.26 millones). Conforme a los axiomas de transmisión de liquidez:
+1. **Pérdida del Amortiguador Primario:** Mientras el ON RRP acumulaba billones, los fondos del mercado monetario absorbían las emisiones de deuda pública sin drenar reservas bancarias. Hoy, al haber tocado fondo, **cada dólar que el Tesoro mantiene aparcado en la TGA ($849,676 M) es un dólar que se resta íntegramente de las reservas de los bancos comerciales**.
+2. **Restricción de Balance Mayorista (SLR y LCR):** La liquidez neta del sistema se sitúa en un umbral restringido de $5.90 billones. Con la tasa directriz en el 3.88% y la cuenta del Tesoro drenando depósitos del circuito interbancario, la capacidad de balance de los intermediarios primarios (*dealers*) para absorber inventario colateralizado se encuentra constreñida. No hay holgura pasiva; la provisión de liquidez es selectiva y vulnerable a picos de volatilidad.
 
 ---
 
 ### 3. Amplitud y Régimen de Mercado (SPY vs RSP, VIX, Cobre/Oro)
+* **Ratio SPY / RSP:** 3.3983 (SPY: 727.44 | RSP: 214.06)  
+* **VIX:** 17.46  
+* **Ratio Cobre / Oro (COPX / GLD):** 0.1829  
+* **Ratio High Yield / Deuda Intermedia (HYG / IEI):** 0.6661  
 
-*   **Amplitud y Concentración (SPY 731.48 / RSP 214.79 = Ratio 3.4056):**  
-    El ratio de concentración SPY frente a su versión equiponderada (RSP) cotiza en un nivel marcadamente elevado (3.4056). Esto evidencia una divergencia estructural: el impulso del índice ponderado por capitalización depende casi exclusivamente de un grupo selecto de megacaps, mientras que la mediana del mercado (RSP) se queda rezagada. No hay confirmación de expansión generalizada; es una subida de "inercia defensiva" en grandes valores.
-*   **Régimen de Volatilidad (VIX en 16.96):**  
-    El VIX se mantiene en el rango de contención (por debajo del umbral de estrés de 20 puntos). No observamos pánico de cobertura ni inversión agresiva de la curva hacia *backwardation*. Sin embargo, situarse sobre 16.96 indica que los operadores pagan primas razonables y que el mercado no está en complacencia ciega (<13).
-*   **Ratios Intermercado (Cobre/Oro y Crédito):**  
-    *   **COPX/GLD (0.1838):** Nivel deprimido que denota falta de convicción en el ciclo de aceleración manufacturera o reactivación industrial global frente a la preferencia de refugio/cobertura monetaria que mantiene firme al oro.
-    *   **HYG/IEI (0.6673):** El diferencial de crédito de alto rendimiento frente a bonos del Tesoro de tramo medio se muestra neutral-estable, sin disparar alarmas inmediatas de apertura de diferenciales (*spread widening*), pero confirmando un entorno de apetito por riesgo selectivo y prudente.
+#### Diagnóstico Intermercado y Amplitud
+* **Divergencia Extrema de Amplitud:** El ratio ponderado vs. equiponderado (SPY/RSP en 3.3983) evidencia una hipertrofia estructural: la cotización agregada descansa en un puñado de megacaps defensivas o tecnológicas, mientras que la mediana del mercado (RSP en 214.06) muestra clara fatiga. Este desacoplamiento suele preceder a fases de corrección por falta de soporte en la base del mercado.
+* **Señal Macro Global (Cobre/Oro):** El ratio COPX/GLD en 0.1829 señala la hegemonía del valor refugio (oro) frente a la demanda industrial cíclica (cobre). Los flujos globales descuentan atonía en el ciclo manufacturero internacional.
+* **Crédito y Volatilidad:** El diferencial de crédito (HYG/IEI = 0.6661) no denota colapso sistémico, pero sí prima de cautela. El VIX en 17.46 se sitúa en el umbral crítico de transición: abandona la zona de complacencia (<14) y entra en el terreno donde los escritorios de derivados comienzan a encarecer la cobertura de cola (*tail risk*).
 
 ---
 
 ### 4. Mapeo de Posicionamiento de Opciones (Zonas de Dolor, Muros de Puts y Calls)
+* **Vencimiento Evaluado:** 2026-12-22 (Dinámica 0DTE)  
+* **Put/Call Ratio Volumen:** 1.2443 (Sesgo defensivo/comprador de protección)  
+* **Soporte Máximo Put OI:** Strike 730.0  
+* **Resistencia Máxima Call OI:** Strike 733.0  
+* **Precio Spot Actual:** 727.44  
 
-Evaluación del contrato SPY al vencimiento actual:
-
-*   **Precio Spot SPY:** 731.48
-*   **Muro de Resistencia (Max Call OI):** **740.0**
-*   **Muro de Soporte (Max Put OI):** **710.0**
-*   **Put/Call Ratio de Volumen:** **0.887**
-
-```text
-[710.0 Soporte Put Wall] <======== [Spot: 731.48] ========> [740.0 Resistencia Call Wall]
-         ▲                                                            ▲
-   Base Estructural                                           Freno Mecánico
-   de Cobertura                                              (Gamma Pinning)
+```
+        RESISTENCIA (Call Wall): 733.0  [Techo de gamma positiva / Toma de beneficios]
+                 ▲
+                 │
+        MURO DE PUTS: 730.0             [ZONA CRÍTICA: Delta / Gamma Flip]
+                 │
+  ► SPOT ACTUAL: 727.44                 [ZONA DE GAMMA CORTA DE DEALERS / PRESIÓN MECÁNICA]
+                 ▼
 ```
 
-**Mecánica de Cobertura de los Creadores de Mercado (*Dealers*):**  
-1.  **Imán y Freno en 740.0:** El precio actual (731.48) cotiza en el tercio superior del rango [710 - 740], a menos de 9 puntos del Call Wall mayor. En este nivel, los creadores de mercado que están cortos de opciones de compra (*short calls*) deben cubrir mecánicamente su delta comprando futuros del subyacente a medida que el precio sube. Sin embargo, al aproximarse a 740.0, la aceleración de la gamma disminuye y el volumen de compra de cobertura decrece, transformando el muro en una zona de fuerte fricción (*gamma pinning*) y toma de beneficios institucional.
-2.  **Soporte Estructural en 710.0:** Representa el suelo operativo donde descansa el mayor interés abierto de protección (*puts*). Cualquier retroceso intradiario hacia 720.0-710.0 encontrará absorción pasiva, ya que los *dealers* recompran coberturas vendidas al aproximarse a su zona de soporte monetario.
-3.  **Put/Call Ratio en 0.887:** Refleja un equilibrio técnico sin excesos eufóricos (no está por debajo de 0.60) ni sobrecompra de seguros de caída, coherente con una subasta de absorción dentro del canal.
+#### Física de la Microestructura de Opciones (Filtro 2 de Convexidad)
+1. **Infracción del Muro de Puts:** El precio spot (727.44) se encuentra operando **por debajo del soporte principal de Puts (730.0)**.
+2. **Dinámica de Cobertura Mecánica (Gamma Corta):** Cuando los inversores institucionales compran puts masivamente (Put/Call ratio de volumen en 1.2443) y el subyacente cae bajo el strike crítico, los creadores de mercado quedan con exposición vendida de delta/gamma. Para mantener la neutralidad del balance, los algoritmos de los *dealers* se ven forzados a **vender futuros del subyacente a medida que el precio desciende**.
+3. **Implicación Intradía:** El nivel de 730.0, que antes fungía como piso, muta operativamente en una resistencia inmediata muy difícil de rebasar sin un choque exógeno de liquidez compradora pasiva. La zona entre 730.0 y 733.0 queda bloqueada por la sobrecarga de inventario.
 
 ---
 
 ### 5. Conclusión y Escenario Más Probable para la Sesión / Semana
 
-**Régimen General:** Mercado en fase de **Distribución / Contención en Rango Alto**, sustentado por baja volatilidad pero amenazado por el agotamiento del drenaje del ON RRP y una amplitud deficiente.
+**Diagnóstico Global:** Régimen de liquidez constreñido por el vaciado del ON RRP y TGA elevada, con el mercado accionario operando en desbalance microestructural bajo el muro de opciones.
 
-*   **Escenario Principal (Probabilidad: 65%):**  
-    Consolidación y compresión de rango entre **728.0 y 738.5**. Posible amago intradiario hacia la zona del Call Wall (740.0), donde las órdenes de venta pasiva institucional y la desaceleración de la cobertura de delta frenarán el avance. La sesión mantendrá sesgo neutral-alcista de fricción, sin tracción para una fuga tendencial limpia por encima de 740.0.
-*   **Escenario Secundario / Desviación (Probabilidad: 35%):**  
-    Fallo de rechazo en 735.0-738.0 que active ventas automáticas hacia el nodo de equilibrio previo en **725.0 - 720.0**. Un quiebre sostenido de los 720.0 expondría el soporte mayor del Put Wall en 710.0, catalizado únicamente si se suscitan tensiones de liquidez intradía en la curva de fondeo.
+* **Escenario Principal (Probabilidad: 65% - Continuación de Presión Defensiva / Búsqueda de Soporte Inferior):**  
+  Mientras el SPY se mantenga por debajo de **730.0**, los *dealers* mantendrán coberturas vendedoras activas. Se proyecta una sesión de alta fricción con sesgo bajista/lateral, donde cualquier intento de rebote hacia el rango 729.50–730.0 encontrará oferta institucional pasiva y ventas de rebalanceo algorítmico. El rango objetivo para la sesión se delimita entre 724.00 y 729.80.
+
+* **Escenario Secundario (Probabilidad: 35% - Short Squeeze Intradía por Recaptura de Gamma):**  
+  Solo si entra un flujo comprador pasivo de gran escala capaz de absorber la liquidez del libro y reintegrar al SPY con solidez por encima de **730.50**, los *dealers* se verían forzados a recomprar sus coberturas cortas (*unwinding* de delta). Este catalizador activaría un impulso rápido hacia la resistencia de Calls en **733.0**, donde el techo de volatilidad frenaría cualquier extensión alcista adicional.
+
+**Recomendación Táctica:** Abstenerse de compras agresivas de ruptura alcista mientras el precio cotice bajo 730.0. Favorecer estrategias de venta de volatilidad fuera de dinero o acompañamiento corto con stop técnico ceñido sobre 730.80.
 
 ---
 
-### 6. Bloque JSON de Salida Estructurada para el Sistema de Trading
+### 6. Bloque JSON de Salida Estructurada
 
 ```json
 {
-  "fecha_analisis": "2026-12-21",
-  "regimen_mercado": "Distribución / Rango Lateral-Alcista",
-  "sesgo_direccional": "Neutral",
-  "niveles_clave_spy": {
-    "spot": 731.48,
-    "resistencia_critica_call_wall": 740.0,
-    "soporte_critico_put_wall": 710.0,
-    "pivote_intermedio": 725.0
+  "sesion": "2026-12-22",
+  "diagnostico_macro": {
+    "liquidez_neta_usd_billones": 5.9,
+    "estado_on_rrp": "Agotado",
+    "tension_balance_reservas": "Elevada",
+    "regimen_macro": "Defensivo / Concentracion en Megacaps"
   },
-  "metricas_clave": {
-    "vix": 16.96,
-    "pcr_volumen": 0.887,
-    "ratio_spy_rsp": 3.4056,
-    "liquidez_neta_billones": 5.9,
-    "on_rrp_millones": 0.296
+  "microestructura_opciones": {
+    "spot_spy": 727.44,
+    "muro_puts_soporte": 730.0,
+    "muro_calls_resistencia": 733.0,
+    "put_call_ratio_volumen": 1.2443,
+    "estado_gamma_dealers": "Gamma Corta (Bajo 730.0)",
+    "comportamiento_cobertura": "Venta prociclica / Presion vendedora en rebotes"
   },
-  "alertas_riesgo": [
-    "Agotamiento total del ON RRP elimina el amortiguador de liquidez ante emisiones del Tesoro.",
-    "Elevada concentración en megacaps (SPY/RSP: 3.4056) advierte sobre fragilidad estructural en amplitud.",
-    "Resistencia mecánica por pinning en el Call Wall de 740.0."
-  ]
+  "ratios_clave": {
+    "spy_rsp": 3.3983,
+    "cobre_oro": 0.1829,
+    "vix": 17.46
+  },
+  "niveles_operativos": {
+    "pivote_clave": 730.0,
+    "resistencia_1": 730.5,
+    "resistencia_2": 733.0,
+    "soporte_inmediato": 725.0,
+    "soporte_secundario": 722.5
+  },
+  "escenario_base": {
+    "sesgo": "Bajista / Cauteloso",
+    "probabilidad": 0.65,
+    "rango_esperado": "724.00 - 729.80"
+  }
 }
 ```
