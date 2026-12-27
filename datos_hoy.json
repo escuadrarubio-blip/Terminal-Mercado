@@ -8,10 +8,10 @@
     "Ratio_Cobre_Oro_COPX_GLD": 0.1842
   },
   "opciones_spy": {
-    "Vencimiento_Evaluado": "2026-12-24",
-    "Put_Call_Ratio_Volumen": 0.5192,
-    "Soporte_Max_Put_OI": 695.0,
-    "Resistencia_Max_Call_OI": 750.0
+    "Vencimiento_Evaluado": "2026-12-28",
+    "Put_Call_Ratio_Volumen": 0.5496,
+    "Soporte_Max_Put_OI": 725.0,
+    "Resistencia_Max_Call_OI": 736.0
   },
   "macro_fred": {
     "Tasa_FEDFUNDS": 3.88,
